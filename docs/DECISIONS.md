@@ -4,6 +4,12 @@
 > This exists so future sessions (and future you) don't re-litigate or accidentally reverse a
 > deliberate choice. Newest entries at the top.
 
+### 2026-10-30 — WhatsApp is +971 50 544 6514
+**Context:** Owner asked to change the WhatsApp number to 0505446514 across the site.
+**Decision:** Store and display as `+971 50 544 6514`. `wa.me` strips to `971505446514`. Contact voice phone stays `+971 50 858 8828`.
+**Alternatives considered:** Local-only `0505446514` in settings — rejected; existing convention and wa.me need country code.
+**Consequences:** Footer, contact, custom, PDP custom-size, and track WhatsApp CTAs all read the setting.
+
 ### 2026-09-20 — No storefront search
 **Context:** Owner asked to leave CSS as-is, then remove the whole search function. Nine named pieces do not need a search box.
 **Decision:** Remove header overlay, footer Search link, catalog-search JS, and WebSite `SearchAction`. Shopify still has `/search`; that template now points to The 9 with no form and stays `noindex`.

@@ -86,6 +86,8 @@ ok(!/data-nc-catalog-search/.test(read('assets/nerocasa.js')), 'storefront JS ha
 ok(!/SearchAction/.test(read('snippets/nc-meta-tags.liquid')), 'JSON-LD has no site search action');
 ok(/info@nerocasa\.com/.test(read('config/settings_data.json')), 'theme contact email is info@nerocasa.com');
 ok(!/nerocasamarbles@gmail\.com/.test(read('snippets/nc-contact-email.liquid')), 'contact snippet is not gmail');
+ok(/\+971 50 544 6514/.test(read('config/settings_data.json')), 'theme WhatsApp is +971 50 544 6514');
+ok(!/971 56 878 8789/.test(read('snippets/nc-whatsapp-link.liquid')), 'WhatsApp snippet is not old number');
 ok(exists('README.md'), 'README exists so GitHub is not AGENTS.md');
 ok(/Marble Furniture UAE/.test(read('snippets/nc-meta-tags.liquid')), 'home SEO title includes UAE');
 ok(/FurnitureStore/.test(read('snippets/nc-meta-tags.liquid')), 'LocalBusiness FurnitureStore schema');

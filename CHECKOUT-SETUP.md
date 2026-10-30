@@ -73,7 +73,7 @@ Guests get a bill **without an account**:
 - Optional copy tweaks in **Edit code** (search, don’t replace the whole file):
   - `Thank you for your purchase!` → `Your NEROCASA order is confirmed`
   - `We're getting your order ready to be shipped. We will notify you when it has been sent.` → `Every piece is made when you order. Production and delivery across the UAE usually take 3 to 7 working days. This email is your receipt.`
-  - Footer `If you have any questions, reply to this email or contact us at` — leave `{{ shop.email }}`; add after that paragraph: Factory Industrial Area 15, Sharjah · WhatsApp +971 56 878 8789 · https://www.nerocasa.com/pages/track-order
+  - Footer `If you have any questions, reply to this email or contact us at` — leave `{{ shop.email }}`; add after that paragraph: Factory Industrial Area 15, Sharjah · WhatsApp +971 50 544 6514 · https://www.nerocasa.com/pages/track-order
 
 Direct: https://admin.shopify.com/store/zhjbdz-yw/settings/notifications
 
