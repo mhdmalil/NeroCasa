@@ -4,6 +4,12 @@
 > This exists so future sessions (and future you) don't re-litigate or accidentally reverse a
 > deliberate choice. Newest entries at the top.
 
+### 2026-12-08 — Contact phone matches WhatsApp (+971 50 544 6514)
+**Context:** Owner asked to unify the call/voice number across the site to match the WhatsApp number (`+971 50 544 6514`).
+**Decision:** Set `contact_phone`, schema default, `nc-contact-phone` fallback, and legal page scripts to `+971 50 544 6514` (`tel:+971505446514`).
+**Alternatives considered:** Keeping separate voice line `+971 50 858 8828` — rejected per owner request.
+**Consequences:** Footer, contact page, JSON-LD `telephone`, and legal page scripts all use `+971 50 544 6514`. Published Shopify legal pages require Admin update or running the publish scripts if they still carry the old number live.
+
 ### 2026-10-30 — WhatsApp is +971 50 544 6514
 **Context:** Owner asked to change the WhatsApp number to 0505446514 across the site.
 **Decision:** Store and display as `+971 50 544 6514`. `wa.me` strips to `971505446514`. Contact voice phone stays `+971 50 858 8828`.

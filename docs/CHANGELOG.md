@@ -3,6 +3,11 @@
 > Dated, human-readable log of what the agent actually changed, session by session. This is for
 > project memory, not a marketing changelog — be specific about files and behavior touched.
 
+### 2026-12-08
+- Changed: Contact/call phone unified to match WhatsApp (`+971 50 544 6514`) in `config/settings_data.json`, `config/settings_schema.json`, `snippets/nc-contact-phone.liquid`, `scripts/publish-legal-pages.mjs`, and `scripts/publish-privacy-page.mjs`, with checks added to `scripts/test-storefront.mjs`.
+- Verified: `node scripts/test-storefront.mjs` passed locally. Nothing pushed or deployed to live store.
+- Follow-up: Owner to review, commit, and push from `C:\Users\Hadi Malil\Desktop\NEROCM` (and update live Shopify Admin legal pages if needed).
+
 ### 2026-10-30
 - Changed: WhatsApp number is `+971 50 544 6514` (050 544 6514) in theme settings, schema default, snippet fallback, contact display, README, and checkout docs. Voice phone `+971 50 858 8828` unchanged.
 - Verified: `node scripts/test-storefront.mjs`; live footer/contact/custom WhatsApp links after theme push.

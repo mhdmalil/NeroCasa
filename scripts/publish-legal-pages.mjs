@@ -23,7 +23,7 @@ const TERMS_BODY = `
 <p><strong>Business Name:</strong> NeroCasa<br>
 <strong>Website:</strong> <a href="https://nerocasa.com/">https://nerocasa.com/</a><br>
 <strong>Email:</strong> <a href="mailto:info@nerocasa.com">info@nerocasa.com</a><br>
-<strong>Phone / WhatsApp:</strong> +971 50 858 8828<br>
+<strong>Phone / WhatsApp:</strong> +971 50 544 6514<br>
 <strong>Country of Operation:</strong> United Arab Emirates<br>
 <strong>Owning Company:</strong> AL SOURAH AL THAHABIA MARBLE &amp; GRANITE L.L.C<br>
 <strong>Trade Licence No.:</strong> 1253846<br>
@@ -467,7 +467,7 @@ const TERMS_BODY = `
 <p>For questions regarding these Terms, an order, a product, a custom design, delivery, installation, returns, or any other NeroCasa service, please contact us:</p>
 <p><strong>NeroCasa</strong></p>
 <p><strong>Email:</strong> <a href="mailto:info@nerocasa.com">info@nerocasa.com</a><br>
-<strong>Phone / WhatsApp:</strong> +971 50 858 8828<br>
+<strong>Phone / WhatsApp:</strong> +971 50 544 6514<br>
 <strong>Website:</strong> <a href="https://nerocasa.com/">https://nerocasa.com/</a></p>
 <p><strong>Owned and backed by:</strong><br>
 <strong>AL SOURAH AL THAHABIA MARBLE &amp; GRANITE L.L.C</strong><br>
@@ -764,7 +764,7 @@ const REFUND_BODY = `
 United Arab Emirates</p>
 <p><strong>Website:</strong> <a href="https://nerocasa.com/">https://nerocasa.com/</a><br>
 <strong>Email:</strong> <a href="mailto:info@nerocasa.com">info@nerocasa.com</a><br>
-<strong>Phone / WhatsApp:</strong> +971 50 858 8828</p>
+<strong>Phone / WhatsApp:</strong> +971 50 544 6514</p>
 
 <h2>21. CHANGES TO THIS POLICY</h2>
 <p>NeroCasa may update this Return &amp; Refund Policy from time to time to reflect changes to our products, services, operations, or applicable legal requirements.</p>

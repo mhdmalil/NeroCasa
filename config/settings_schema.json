@@ -72,8 +72,8 @@
         "type": "text",
         "id": "contact_phone",
         "label": "Phone",
-        "default": "+971 50 858 8828",
-        "info": "Include country code. Shown in footer and contact page (not WhatsApp)."
+        "default": "+971 50 544 6514",
+        "info": "Include country code. Shown in footer and contact page."
       },
       {
         "type": "text",
